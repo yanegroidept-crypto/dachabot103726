@@ -187,7 +187,7 @@
   },
   {
     "id": "test_love_language",
-    "used": false,
+    "used": true,
     "topic": "Тест: твой язык любви — слова, время, подарки, забота или прикосновения",
     "ready_post": ""
   },
